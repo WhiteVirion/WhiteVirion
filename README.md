@@ -1,5 +1,3 @@
-![Matsvei — .NET / Python Developer](assets/header.svg)
-
 **Русский** · [English](README.en.md)
 
 Пишу на C# и Python. В AutoFlow я связал веб-интерфейс с API для управления заявками СТО, а в SoundWave — десктопный плеер с сервером музыкальной библиотеки.

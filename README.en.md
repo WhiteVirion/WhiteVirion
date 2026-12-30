@@ -1,5 +1,3 @@
-![Matsvei — .NET / Python Developer](assets/header.svg)
-
 [Русский](README.md) · **English**
 
 I build applications with C# and Python. In AutoFlow I connected a web dashboard to a service request API. In SoundWave I paired a Windows player with a music library server.
